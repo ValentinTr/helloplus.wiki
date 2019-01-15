@@ -13,3 +13,13 @@ Install :
 Usage :  
 Run application > arguments
 Les arguments sont : -i names.csv
+
+
+
+Accueil --> Nom du projet, description, auteur
+Install --> à partir d'un distribution binaire (bindist), à partir de srcdist
+Test
+Manuel d'utilisation --> Avec descriptif (Captures d'écrans/copies commandes)
+Manuel technique --> Uml, BD,Algo ...
+Licence
+Dependences
