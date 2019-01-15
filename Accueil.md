@@ -1,5 +1,7 @@
-Nom projet : Helloplus
-This is an <h2> tag
+<h2> Nom projet </h2> 
+
+Helloplus
+
 Description : Ce projet à été effectué lors du deuxieme CM de POA qui à été dés lors assisté par Mr Roussanaly.
 Le projet consiste en une création d'un projet maven en prenant en compte les modification du pom.xml et de la prise en compte d'un fichier CSV.
 
