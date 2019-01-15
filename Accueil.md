@@ -8,8 +8,10 @@ Ce projet à été effectué lors du deuxieme CM de POA qui à été dés lors a
 Le projet consiste en une création d'un projet maven en prenant en compte les modification du pom.xml et de la prise en compte d'un fichier CSV.
 
 <h2> Auteurs </h2>
-  -  Création de l’énoncé : Azim Roussanaly
-  -  Auteur du git : Valentin Trombini
+     <h3>Création de l’énoncé </h3>
+             Azim Roussanaly
+     <h3>Création du projet</h3>
+             Valentin Trombini
 
 
 
